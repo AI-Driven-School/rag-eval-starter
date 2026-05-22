@@ -1,0 +1,17 @@
+{
+  "name": "rag-eval-starter",
+  "version": "0.1.0",
+  "description": "Minimal RAG retriever + retrieval-quality evaluation (recall/precision/MRR), no API key required.",
+  "type": "module",
+  "scripts": {
+    "eval": "tsx eval/eval.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
